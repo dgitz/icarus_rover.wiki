@@ -38,6 +38,9 @@ Matlab based.
 
 ## References
 [D* Lite Search](http://idm-lab.org/bib/abstracts/papers/aaai02b.pdf)
+
 [ROS gmapping Stack](http://wiki.ros.org/gmapping)
+
 [ROS LaserScan Message](http://docs.ros.org/api/sensor_msgs/html/msg/LaserScan.html)
+
 [ROS navigation Stack](http://wiki.ros.org/navigation)
