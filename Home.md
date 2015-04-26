@@ -1,1 +1,1 @@
-[ICARUS Rover Wiki](https://code.google.com/p/icarus-uav-system/wiki/ICARUS_ROVER)
+![](http://fast-robotics.com/wp-content/uploads/2015/04/rover_26April2015.jpg)
