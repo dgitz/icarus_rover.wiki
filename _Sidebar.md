@@ -5,9 +5,9 @@
 * [Autonomous Recharging](https://github.com/dgitz/icarus_rover/wiki/ICARUS_ROVER_RECHARGE)
 # Components
 ## Controllers
-* Robot Controller
-* Motion Controller
-* Sonic Controller
+  * Robot Controller
+  * Motion Controller
+  * Sonic Controller
 ## Sensors
 ## Actuators
 ## Power
