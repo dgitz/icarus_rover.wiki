@@ -21,20 +21,20 @@ Matlab based.
 `Vehicle.Max_Right = 30; %Degrees`
 `Vehicle.Wheel_Radius = 3; %Inches`
 ### Sonar Parameters
-Sonar_Beamwidth %Degrees
-Sonar_Max_Distance %Inches
-SonarSensor_MaxAngle %Degrees
-SonarSensor_MinAngle %Degrees
+`Sonar_Beamwidth %Degrees`
+`Sonar_Max_Distance %Inches`
+`SonarSensor_MaxAngle %Degrees`
+`SonarSensor_MinAngle %Degrees`
 ### Environment & Obstacle Parameters
-Room_Width = 255; %Inches
-Room_Height = 255; %Inches
-Obstacle_Density = .3; %Percent
-Obstacle_Small_Diameter = 5; %Inches
-Obstacle_Large_Diameter = 50; %Inches
+`Room_Width = 255; %Inches`
+`Room_Height = 255; %Inches`
+`Obstacle_Density = .3; %Percent`
+`Obstacle_Small_Diameter = 5; %Inches`
+`Obstacle_Large_Diameter = 50; %Inches`
 ### Test Scripts
-TestSensorSweep?: Sweeps Sonar Sensors back and forth
-TestVehicleRandomWalk?: Randomly drives Vehicle around Environment
-TestOccupancyGrid?: Tests Occupancy Grid functionality
+`TestSensorSweep: Sweeps Sonar Sensors back and forth`
+`TestVehicleRandomWalk: Randomly drives Vehicle around Environment`
+`TestOccupancyGrid: Tests Occupancy Grid functionality`
 ## References
 D* Lite Search
 
