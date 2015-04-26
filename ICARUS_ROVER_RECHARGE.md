@@ -21,11 +21,13 @@ Filename: filtermethod_detectmethod_capturedate_pickeddate.csv
 Threshold | Erode | Dilate | Score | FPS
 ### Testing
 ### Test Camera Operation
-`luvcview -d /dev/video1`
-`--or--`
-`sudo ./test`
-`--or--`
-`sudo ./tracking`
+
+    luvcview -d /dev/video1
+    --or--
+    sudo ./test
+    --or--
+    sudo ./tracking
+
 Operating Instructions
 Perform Image Acquisition Process
 Terminal 1:
