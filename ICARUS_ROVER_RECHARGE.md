@@ -8,24 +8,24 @@ The ICARUS_ROVER_RECHARGE Project is designed to allow a robot to autonomously f
 ## Target-Finding
 Finding a Target in an image is broken into several pieces. First, a large amount of exemplar images are taken. Then the targets in each image are specified manually. Finally an image processor is tuned (either extensively or with an Evolutionary Algorithm) with a feature detection process.
 
-
+![](http://fast-robotics.com/wp-content/uploads/2015/04/Image1.png)
 
 An examplar of a Target Image
-Training Target Data
+### Training Target Data
 Filename: capturedate.cvs
 
-Filename	Target1_x	Target1_y	Target2_x	Target2_y
-Training Result Data
+Filename | Target1_x | Target1_y | Target2_x | Target2_y
+### Training Result Data
 Filename: filtermethod_detectmethod_capturedate_pickeddate.csv
 
-Threshold	Erode	Dilate	Score	FPS
-Testing
-Test Camera Operation
-luvcview -d /dev/video1
---or--
-sudo ./test
---or--
-sudo ./tracking
+Threshold | Erode | Dilate | Score | FPS
+### Testing
+### Test Camera Operation
+`luvcview -d /dev/video1`
+`--or--`
+`sudo ./test`
+`--or--`
+`sudo ./tracking`
 Operating Instructions
 Perform Image Acquisition Process
 Terminal 1:
