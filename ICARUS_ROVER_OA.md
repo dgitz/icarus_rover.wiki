@@ -14,11 +14,17 @@ Matlab based.
 ### Vehicle Parameters
 
 `Vehicle.Width = 12; %Inches`
+
 `Vehicle.Length = 18; %Inches`
+
 `Vehicle.Current_Point_Angle = 290; %Degrees`
+
 `Vehicle.Max_Speed = 10; %Inches/Second`
+
 `Vehicle.Max_Left = -30; %Degrees`
+
 `Vehicle.Max_Right = 30; %Degrees`
+
 `Vehicle.Wheel_Radius = 3; %Inches`
 
 ### Sonar Parameters
