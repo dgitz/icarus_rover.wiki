@@ -28,23 +28,23 @@ Threshold | Erode | Dilate | Score | FPS
     --or--
     sudo ./tracking
 
-Operating Instructions
-Perform Image Acquisition Process
+## Operating Instructions
+### Perform Image Acquisition Process
 Terminal 1:
-roscore
+    roscore
 Terminal 2:
-cd ~/catkin_ws
-source ./devel/setup.bash
-roslaunch icarus_rover_rc acquire_train_images.launch 
+    cd ~/catkin_ws
+    source ./devel/setup.bash
+    roslaunch icarus_rover_rc acquire_train_images.launch 
 Every time you left-click the image window it will save the image to a folder.
 
-Pick Targets from Training Images
+### Pick Targets from Training Images
 Terminal 1:
-roscore
+    roscore
 Terminal 2:
-cd ~/catkin_ws
-source ./devel/setup.bash
-roslaunch icarus_rover_rc pick_targets_from_train_images.launch 
+    cd ~/catkin_ws
+    source ./devel/setup.bash
+    roslaunch icarus_rover_rc pick_targets_from_train_images.launch 
 For each image click at most 2 Targets. If the image doesn't contain a Target right-click anywhere in the image. Press space to see the selected targets (or nothing happens if right-click was pressed). Press space again to advance to the next image.
 
 Tuning Process
