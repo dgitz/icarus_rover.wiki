@@ -4,11 +4,11 @@
 Matlab based.
 
 ## Tasks
-Develop Vehicle simulation for Ackermann steering UGV based on real-world parameters. - DONE
-Develop simulation of rotating Sonar Sensors. - DONE
-Develop simulated environment that includes circular Obstacles. - DONE
-Develop mapping code between Sonar Sensors and Occupancy Grid. - IN WORK
-Develop Obstacle Avoidance code based on Obstacles and random goal position. - NOT STARTED
+* Develop Vehicle simulation for Ackermann steering UGV based on real-world parameters. - DONE
+* Develop simulation of rotating Sonar Sensors. - DONE
+* Develop simulated environment that includes circular Obstacles. - DONE
+* Develop mapping code between Sonar Sensors and Occupancy Grid. - IN WORK
+* Develop Obstacle Avoidance code based on Obstacles and random goal position. - NOT STARTED
 
 ## Operating-Instructions
 ### Vehicle Parameters
