@@ -35,6 +35,7 @@ Matlab based.
 * TestSensorSweep: Sweeps Sonar Sensors back and forth
 * TestVehicleRandomWalk: Randomly drives Vehicle around Environment
 * TestOccupancyGrid: Tests Occupancy Grid functionality
+
 ## References
 [D* Lite Search](http://idm-lab.org/bib/abstracts/papers/aaai02b.pdf)
 [ROS gmapping Stack](http://wiki.ros.org/gmapping)
