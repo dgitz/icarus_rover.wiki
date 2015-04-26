@@ -25,8 +25,9 @@ Matlab based.
 
 `Sonar_Beamwidth %Degrees`
 `Sonar_Max_Distance %Inches`
-`SonarSensor_MaxAngle %Degrees`
-`SonarSensor_MinAngle %Degrees`
+
+SonarSensor_MaxAngle %Degrees
+SonarSensor_MinAngle %Degrees
 
 ### Environment & Obstacle Parameters
 
