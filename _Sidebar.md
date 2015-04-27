@@ -9,7 +9,7 @@
 * Components
   * Controllers
     * Robot Controller
-    * Motion Controller
+    * [Motion Controller](https://github.com/dgitz/icarus_rover/wiki/ICARUS_ROVER_MC)
     * Sonic Controller
   * Sensors
   * Actuators
