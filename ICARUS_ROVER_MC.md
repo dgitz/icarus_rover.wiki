@@ -5,6 +5,15 @@
 # Troubleshooting
 * avrdude: stk500v2_ReceiveMessage(): timeout
     * Use different USB Cable.
+# Pinout
+APM output pin 1 = Servo.h pin 12 
+APM output pin 2 = Servo.h pin 11 
+APM output pin 3 = Servo.h pin 8 
+APM output pin 4 = Servo.h pin 7 
+APM output pin 5 = Servo.h pin 6 
+APM output pin 6 = Servo.h pin 3 
+APM output pin 7 = Servo.h pin 2
+APM output pin 8 = Servo.h pin 5
 
 #Program
 ## Message Building Example
