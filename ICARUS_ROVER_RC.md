@@ -1,5 +1,5 @@
 # ICARUS Rover Robot Controller
-
+The ICARUS Rover Robot Controller is made up of an ODroid-X2 running LUbuntu and ROS Groovy.  
 #Program
 
 ## Message Building Example
