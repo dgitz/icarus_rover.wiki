@@ -8,7 +8,7 @@
   * Charging Probe
 * Components
   * Controllers
-    * Robot Controller
+    * [Robot Controller](https://github.com/dgitz/icarus_rover/wiki/ICARUS_ROVER_RC)
     * [Motion Controller](https://github.com/dgitz/icarus_rover/wiki/ICARUS_ROVER_MC)
     * Sonic Controller
   * Sensors
