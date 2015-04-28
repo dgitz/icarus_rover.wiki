@@ -12,11 +12,7 @@
 
 ## Message Building Example
 
-## Message Parsing Example
-    if (in_message.substring(0,4) == "$NAV")
-      {
-        Serial.println("Got NAV Message.");
-      }
+## Message Writing Example
 ## Message Reading Example
     void serialEvent2() {
       while ((Serial2.available()>0) && (in_message_completed == 0)) {
@@ -36,3 +32,8 @@
         }
       }
     }
+## Message Parsing Example
+    if (in_message.substring(0,4) == "$NAV")
+      {
+        Serial.println("Got NAV Message.");
+      }
