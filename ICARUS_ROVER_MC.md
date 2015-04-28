@@ -9,9 +9,7 @@
     * Use different USB Cable.
 
 #Program
-
 ## Message Building Example
-
 ## Message Writing Example
 ## Message Reading Example
     void serialEvent2() {
