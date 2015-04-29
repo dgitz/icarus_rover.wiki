@@ -7,3 +7,4 @@
 
 ![](http://fast-robotics.com/wp-content/uploads/2015/04/RoverModel_26April2015.png)
 ![](http://fast-robotics.com/wp-content/uploads/2015/04/RoverInEnvironment.png)
+![](http://fast-robotics.com/wp-content/uploads/2015/04/2015-04-28-20.58.39.jpg)
