@@ -1,4 +1,4 @@
-# ICARUS_ROVER_MC
+# ICARUS Rover Motion Controller
 
 # Operation
 
@@ -40,6 +40,17 @@
     }
 ## Message Parsing Example
     if (in_message.substring(0,4) == "$NAV")
-      {
-        Serial.println("Got NAV Message.");
-      }
+    {
+        Serial.print("Got NAV Message: ");
+        value1 = getValue(in_message,',',1).toInt();
+        value2 = getValue(in_message,',',2).toInt();
+        SteerServo.write(value2);
+        DriveMotor.write(value1);
+        Serial.print(value1);
+        Serial.print(" ");
+        Serial.println(value2);
+    }
+    else if(in_message.substring(0,4) == "$SEN")
+    {
+        Serial.println("Got SEN Message.");
+    }
