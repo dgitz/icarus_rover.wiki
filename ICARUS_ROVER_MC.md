@@ -19,6 +19,13 @@
 #Program
 ## Message Building Example
 ## Message Writing Example
+    Serial2.print("$POS,");
+    Serial2.print(pos_x,2);
+    Serial2.print(",");
+    Serial2.print(pos_y,2);
+    Serial2.print(",");
+    Serial2.print(heading,2);
+    Serial2.println("*");
 ## Message Reading Example
     void serialEvent2() {
       while ((Serial2.available()>0) && (in_message_completed == 0)) {
