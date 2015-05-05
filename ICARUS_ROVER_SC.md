@@ -13,11 +13,12 @@
   PING3 = GPIO3
 
 #Program
-## Message Building Example
-## Message Writing Example
+## Message Building & Writing Example
+    uart.str(rc_port,string("$SON,"))
+    uart.dec(rc_port,ping.Inches(PING1))
+    uart.str(rc_port,string(","))
+    uart.dec(rc_port,ping.Inches(PING2))
+    uart.str(rc_port,string(","))
+    uart.dec(rc_port,ping.Inches(PING3))
+    uart.str(rc_port,string("*",CR,LF))
   
-## Message Reading Example
-   
-## Message Parsing Example
-  
-
