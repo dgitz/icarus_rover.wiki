@@ -8,7 +8,9 @@
 
 
 # Pinout
-
+  PING1 = GPIO5
+  PING2 = GPIO4
+  PING3 = GPIO3
 
 #Program
 ## Message Building Example
