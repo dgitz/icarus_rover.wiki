@@ -14,3 +14,4 @@
   * Sensors
   * Actuators
   * Power
+* [Diagnostics](https://github.com/dgitz/icaus_rover/wiki/ICARUS_ROVER_DIAG)
