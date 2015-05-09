@@ -4,7 +4,7 @@
   * [Live Validation](https://github.com/dgitz/icarus_rover/wiki/ICARUS_ROVER_LIVE)
   * [Autonomous Recharging](https://github.com/dgitz/icarus_rover/wiki/ICARUS_ROVER_RECHARGE)
 * Subsystems
-  * Sonar Turret
+  * [Sonar Turret](https://github.com/dgitz/icarus_rover/wiki/ICARUS_ROVER_SONAR_TURRET)
   * Charging Probe
 * Components
   * Controllers
