@@ -15,3 +15,4 @@
   * Actuators
   * Power
 * [Diagnostics](https://github.com/dgitz/icarus_rover/wiki/ICARUS_ROVER_DIAG)
+* [Troubleshooting](https://github.com/dgitz/icarus_rover/wiki/Troubleshoot)
