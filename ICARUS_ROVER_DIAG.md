@@ -1,5 +1,5 @@
 # ICARUS Rover Diagnostics
-The ICARUS Rover Diagnostics are ROS Messages defined by 5 Fields:
+The ICARUS Rover Diagnostics are ROS Messages defined by 6 Fields and an optional Message.
 
 ## Field 1: System
 
@@ -23,8 +23,19 @@ The ICARUS Rover Diagnostics are ROS Messages defined by 5 Fields:
 |1|2| Motion Controller|
 |1|3|Sonic Controller|
 
-## Field 3: Diagnostic_Type
-| Field 3 | Description |
+## Field 3: Component
+| Field 1 | Field 2 | Field 3| Description|
+|:-------:|:-------:|:------:|:----------:|
+|X|X|0|Entire Subsystem|
+|1|1|1|Diagnostic Node|
+|1|1|2|Navigation Node|
+|1|1|3|Motion Controller Node|
+|1|1|4|Sonic Controller Node|
+|1|1|5|Evolution Node|
+|1|1|6|Targeting Node|
+
+## Field 4: Diagnostic_Type
+| Field 4 | Description |
 | :------:|:-----------------------------------|
 |0|No Error|
 |1|Electrical|
@@ -35,8 +46,8 @@ The ICARUS Rover Diagnostics are ROS Messages defined by 5 Fields:
 |6|Data Storage|
 |9|General Error|
 
-## Field 4: Severity
-| Field 4| Description |
+## Field 5: Severity
+| Field 5| Description |
 | :------:|:-----------------------------------|
 |0|No Error|
 |1| Information|
@@ -45,8 +56,8 @@ The ICARUS Rover Diagnostics are ROS Messages defined by 5 Fields:
 |4|Severe|
 |5|Emergency|
 
-## Field 5: Diagnostic_Message
-| Field 5| Description |
+## Field 6: Diagnostic_Message
+| Field 6| Description |
 | :------:|:-----------------------------------|
 |0|No Error, Normal Operation|
 |1|Initializing|
