@@ -11,17 +11,17 @@ The ICARUS Rover Robot Controller is made up of an ODroid-X2 running LUbuntu and
  * Transmits Charging Probe Commands to the Motion Controller.
  * Published Topics:
    * ICARUS_Motion_Controller_Diagnostics (icarus_rover_rc::Diagnostic)
-   * ICARUS_Probe_Stats (icarus_rover_rc::ICARUS_Probe_Status)
+   * ICARUS_Probe_Stats (icarus_rover_rc::[ICARUS_Probe_Status](https://github.com/dgitz/icarus_rover_rc/blob/master/msg/ICARUS_Probe_Status.msg))
  * Subscribed Topics:
-   * ICARUS_Probe_Command (icarus_rover_rc::ICARUS_Probe_Command)
-   * ICARUS_Rover_Control (sensor_msgs::Joy)
+   * ICARUS_Probe_Command (icarus_rover_rc::[ICARUS_Probe_Command](https://github.com/dgitz/icarus_rover_rc/blob/master/msg/ICARUS_Probe_Command.msg))
+   * ICARUS_Rover_Control ([sensor_msgs::Joy](http://docs.ros.org/indigo/api/sensor_msgs/html/msg/Joy.html))
 
 ## Sonic_Controller_Node 
  * Receives Sonic Messages from the Sonic Controller.
  * Builds Sonar Scan Message
  * Published Topics:
    * ICARUS_Sonic_Controller_Diagnostics (icarus_rover_rc::Diagnostic)
-   * ICARUS_Sonar_Scan (sensor_msgs::LaserScan)
+   * ICARUS_Sonar_Scan ([sensor_msgs::LaserScan](http://docs.ros.org/api/sensor_msgs/html/msg/LaserScan.html))
  * Subscribed Topics:
 
 ## Diagnostics_Node
@@ -33,16 +33,16 @@ The ICARUS Rover Robot Controller is made up of an ODroid-X2 running LUbuntu and
  * Generates Driving and Steering Commands based on Obstacle Avoidance and Path Planning.
  * Published Topics:
    * ICARUS_Navigation_Diagnostics (icarus_rover_rc::Diagnostic)
-   * ICARUS_Rover_Control (sensor_msgs::Joy)
+   * ICARUS_Rover_Control ([sensor_msgs::Joy](http://docs.ros.org/indigo/api/sensor_msgs/html/msg/Joy.html))
  * Subscribed Topics:
 
 ## Targeting Node
  * Generates Driving and Steering Commands based on relative pose between Robot and Target.
  * Published Topics:
    * ICARUS_Targeting_Diagnostics (icarus_rover_rc::Diagnostic)
-   * ICARUS_Target_Status (icarus_rover_rc::ICARUS_Target_Status)
+   * ICARUS_Target_Status (icarus_rover_rc::[ICARUS_Target_Status](https://github.com/dgitz/icarus_rover_rc/blob/master/msg/ICARUS_Target_Status.msg))
  * Subscribed Topics:
-   * usb_cam/image_raw (sensor_msgs::ImageConstPtr)
+   * usb_cam/image_raw ([sensor_msgs::Image](http://docs.ros.org/api/sensor_msgs/html/msg/Image.html))
 
 ## Evolution Node
  * Published Topics:
@@ -51,6 +51,7 @@ The ICARUS Rover Robot Controller is made up of an ODroid-X2 running LUbuntu and
 
 ## usb_cam
   * Published Topics:
+    * usb_cam/image_raw ([sensor_msgs::Image](http://docs.ros.org/api/sensor_msgs/html/msg/Image.html))
   * Subscribed Topics: None
 
 # Operation
