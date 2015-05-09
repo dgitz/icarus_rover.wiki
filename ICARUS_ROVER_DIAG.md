@@ -25,7 +25,7 @@ The ICARUS Rover Diagnostics are ROS Messages defined by 6 Fields and an optiona
 
 ## Field 3: Component
 | Field 1 | Field 2 | Field 3| Description|
-|:-------:|:-------:|:------:|:----------:|
+|:-------:|:-------:|:------:|:----------|
 |X|X|0|Entire Subsystem|
 |1|1|1|Diagnostic Node|
 |1|1|2|Navigation Node|
