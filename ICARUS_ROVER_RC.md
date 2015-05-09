@@ -1,5 +1,57 @@
 # ICARUS Rover Robot Controller
-The ICARUS Rover Robot Controller is made up of an ODroid-X2 running LUbuntu and ROS Groovy.  
+The ICARUS Rover Robot Controller is made up of an ODroid-X2 running LUbuntu and ROS Groovy. 
+
+# ROS Nodes
+## Main_Node
+ * Published Topics:
+ * Subscribed Topics:
+
+## Motion_Controller_Node
+ * Transmits Driving and Steering Commands to the Motion Controller.
+ * Transmits Charging Probe Commands to the Motion Controller.
+ * Published Topics:
+   * ICARUS_Motion_Controller_Diagnostics (icarus_rover_rc::Diagnostic)
+   * ICARUS_Probe_Stats (icarus_rover_rc::ICARUS_Probe_Status)
+ * Subscribed Topics:
+   * ICARUS_Probe_Command (icarus_rover_rc::ICARUS_Probe_Command)
+   * ICARUS_Rover_Control (sensor_msgs::Joy)
+
+## Sonic_Controller_Node 
+ * Receives Sonic Messages from the Sonic Controller.
+ * Builds Sonar Scan Message
+ * Published Topics:
+   * ICARUS_Sonic_Controller_Diagnostics (icarus_rover_rc::Diagnostic)
+   * ICARUS_Sonar_Scan (sensor_msgs::LaserScan)
+ * Subscribed Topics:
+
+## Diagnostics_Node
+ * Listens to all Diagnostic Messages and outputs to Screen based on Severity Level.
+ * Published Topics:
+ * Subscribed Topics:
+
+## Navigation_Node
+ * Generates Driving and Steering Commands based on Obstacle Avoidance and Path Planning.
+ * Published Topics:
+   * ICARUS_Navigation_Diagnostics (icarus_rover_rc::Diagnostic)
+   * ICARUS_Rover_Control (sensor_msgs::Joy)
+ * Subscribed Topics:
+
+## Targeting Node
+ * Generates Driving and Steering Commands based on relative pose between Robot and Target.
+ * Published Topics:
+   * ICARUS_Targeting_Diagnostics (icarus_rover_rc::Diagnostic)
+   * ICARUS_Target_Status (icarus_rover_rc::ICARUS_Target_Status)
+ * Subscribed Topics:
+   * usb_cam/image_raw (sensor_msgs::ImageConstPtr)
+
+## Evolution Node
+ * Published Topics:
+   * ICARUS_Evolution_Diagnostics (icarus_rover_rc::Diagnostic)
+ * Subscribed Topics:
+
+## usb_cam
+  * Published Topics:
+  * Subscribed Topics: None
 
 # Operation
 ## SSH Access
