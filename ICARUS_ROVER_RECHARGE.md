@@ -119,7 +119,7 @@ This is computed on each Candidate by:
 The Candidates of a Population are sorted based on their pick_score. The top 5 are selected for the next process, the bottom 5 are selected to be removed from the population. Here is an example:
 
 |Candidate ID|	Candidate Fitness|	pick_score|	W/O Probability | W/ Probability|
-|:----------:|:-----------------:|:----------------:|:----------------:|:--------------:|
+|:----------:|:-----------------:|:----------------:|:----------------:|:----------------:|
 |8	|0.9612	|0.9223	|BEST LIST|	BEST LIST|
 |15	|0.9401	|0.9085	|BEST LIST|	BEST LIST|
 |3	|0.9659	|0.7109	|BEST LIST|	BEST LIST|
