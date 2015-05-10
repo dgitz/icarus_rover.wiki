@@ -1,7 +1,14 @@
 # ICARUS ROVER OBSTACLE AVOIDANCE
 
 ## Introduction
-Matlab based.
+The primary Obstacle Avoidance algorithms are developed using a Matlab based simulation of the ICARUS Rover (here, the **SimRover**).  This algorithm works by:
+ 1. A random environment with Obstacles is constructed.
+   * To simplify computation, these Obstacles are created as circles with varying diameters.
+ 1. A Starting Pose and a Goal Pose are created, and the SimRover is placed at the Starting Pose.
+ 1. The SimRover, using its SonarTurret locates Obstacles in its vicinity and creates an Occupancy Grid map.
+ 1. The SimRover generates a path from its current Pose to the Goal Pose.
+ 1. This path is updated continuously as new sensor data is made available, as the SimRover moves towards the Goal Pose.
+
 
 ## Tasks
 * Develop Vehicle simulation for Ackermann steering UGV based on real-world parameters. - DONE
