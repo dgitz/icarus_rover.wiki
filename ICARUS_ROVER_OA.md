@@ -68,6 +68,8 @@ These parameters are tuned during the [Evolutionary Algorithm Project](https://g
 * TestOccupancyGrid: Tests Occupancy Grid functionality
 
 ## References
+[Mathworks Occupancy Grid Example](http://www.mathworks.com/help/robotics/examples/updating-an-occupancy-grid-from-range-sensor-data.html)
+
 [D* Lite Search](http://idm-lab.org/bib/abstracts/papers/aaai02b.pdf)
 
 [ROS gmapping Stack](http://wiki.ros.org/gmapping)
