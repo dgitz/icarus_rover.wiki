@@ -7,8 +7,13 @@ The primary Obstacle Avoidance algorithms are developed using a Matlab based sim
  1. A Starting Pose and a Goal Pose are created, and the SimRover is placed at the Starting Pose.
  1. The SimRover, using its SonarTurret locates Obstacles in its vicinity and creates an Occupancy Grid map.
  1. The SimRover generates a path from its current Pose to the Goal Pose.
- 1. This path is updated continuously as new sensor data is made available, as the SimRover moves towards the Goal Pose.
+ 1. The SimRover moves along this path.
+ 1. This path is updated continuously as new sensor data is made available.
 
+Within this project there are several parameters that are tunable to optimize the movements of the SimRover.  These parameters are:
+  *
+
+These parameters are tuned during the [Evolutionary Algorithm Project](https://github.com/dgitz/icarus_rover/wiki/ICARUS_ROVER_EA) and validated during the [Live Validation Project](https://github.com/dgitz/icarus_rover/wiki/ICARUS_ROVER_LIVE).
 
 ## Tasks
 * Develop Vehicle simulation for Ackermann steering UGV based on real-world parameters. - DONE
