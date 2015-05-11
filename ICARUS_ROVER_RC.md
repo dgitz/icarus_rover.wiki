@@ -6,14 +6,14 @@ The ICARUS Rover Robot Controller is made up of an ODroid-X2 running LUbuntu and
 # ROS Nodes
 ## Main_Node
  * Published Topics:
-   * ICARUS_Main_Diagnostics (icarus_rover_rc::Diagnostic)
+   * ICARUS_Main_Diagnostics ([icarus_rover_rc::Diagnostic](https://github.com/dgitz/icarus_rover_rc/blob/master/msg/ICARUS_Diagnostic.msg))
  * Subscribed Topics:
 
 ## Motion_Controller_Node
  * Transmits Driving and Steering Commands to the Motion Controller.
  * Transmits Charging Probe Commands to the Motion Controller.
  * Published Topics:
-   * ICARUS_Motion_Controller_Diagnostics (icarus_rover_rc::Diagnostic)
+   * ICARUS_Motion_Controller_Diagnostics ([icarus_rover_rc::Diagnostic](https://github.com/dgitz/icarus_rover_rc/blob/master/msg/ICARUS_Diagnostic.msg))
    * ICARUS_Probe_Stats ([icarus_rover_rc::ICARUS_Probe_Status](https://github.com/dgitz/icarus_rover_rc/blob/master/msg/ICARUS_Probe_Status.msg))
    * ICARUS_Rover_Pose ([geometry_msgs/pose2D](http://docs.ros.org/api/geometry_msgs/html/msg/Pose2D.html))
  * Subscribed Topics:
@@ -24,14 +24,14 @@ The ICARUS Rover Robot Controller is made up of an ODroid-X2 running LUbuntu and
  * Receives Sonic Messages from the Sonic Controller.
  * Builds Sonar Scan Message
  * Published Topics:
-   * ICARUS_Sonic_Controller_Diagnostics (icarus_rover_rc::Diagnostic)
+   * ICARUS_Sonic_Controller_Diagnostics ([icarus_rover_rc::Diagnostic](https://github.com/dgitz/icarus_rover_rc/blob/master/msg/ICARUS_Diagnostic.msg))
  * Subscribed Topics:
 
 ## Navigation_Node
  * Generates Path for ICARUS Rover.
  * Generates Driving and Steering Commands.
  * Published Topics:
-   * ICARUS_Navigation_Diagnostics (icarus_rover_rc::Diagnostic)
+   * ICARUS_Navigation_Diagnostics ([icarus_rover_rc::Diagnostic](https://github.com/dgitz/icarus_rover_rc/blob/master/msg/ICARUS_Diagnostic.msg))
    * ICARUS_Path ([nav_msgs/Path](http://docs.ros.org/indigo/api/nav_msgs/html/msg/Path.html))
    * ICARUS_Rover_Control ([sensor_msgs::Joy](http://docs.ros.org/indigo/api/sensor_msgs/html/msg/Joy.html))
  * Subscribed Topics:
@@ -41,7 +41,7 @@ The ICARUS Rover Robot Controller is made up of an ODroid-X2 running LUbuntu and
 ## Mapping_Node
  * Generates Occupancy Grid Map based on Sonar data and Pose data.
  * Published Topics:
-   * ICARUS_Mapping_Diagnostics (icarus_rover_rc::Diagnostic)
+   * ICARUS_Mapping_Diagnostics ([icarus_rover_rc::Diagnostic](https://github.com/dgitz/icarus_rover_rc/blob/master/msg/ICARUS_Diagnostic.msg))
    * ICARUS_OccupancyGrid ([nav_msgs/OccupancyGrid](http://docs.ros.org/api/nav_msgs/html/msg/OccupancyGrid.html))
  * Subscribed Topics:
    * ICARUS_Rover_Pose ([geometry_msgs/pose2D](http://docs.ros.org/api/geometry_msgs/html/msg/Pose2D.html))
@@ -50,14 +50,14 @@ The ICARUS Rover Robot Controller is made up of an ODroid-X2 running LUbuntu and
 ## Targeting Node
  * Generates Driving and Steering Commands based on relative pose between Robot and Target.
  * Published Topics:
-   * ICARUS_Targeting_Diagnostics (icarus_rover_rc::Diagnostic)
+   * ICARUS_Targeting_Diagnostics ([icarus_rover_rc::Diagnostic](https://github.com/dgitz/icarus_rover_rc/blob/master/msg/ICARUS_Diagnostic.msg))
    * ICARUS_Target_Status ([icarus_rover_rc::ICARUS_Target_Status](https://github.com/dgitz/icarus_rover_rc/blob/master/msg/ICARUS_Target_Status.msg))
  * Subscribed Topics:
    * usb_cam/image_raw ([sensor_msgs::Image](http://docs.ros.org/api/sensor_msgs/html/msg/Image.html))
 
 ## Evolution Node
  * Published Topics:
-   * ICARUS_Evolution_Diagnostics (icarus_rover_rc::Diagnostic)
+   * ICARUS_Evolution_Diagnostics ([icarus_rover_rc::Diagnostic](https://github.com/dgitz/icarus_rover_rc/blob/master/msg/ICARUS_Diagnostic.msg))
  * Subscribed Topics:
 
 ## usb_cam
