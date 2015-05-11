@@ -50,11 +50,12 @@ The ICARUS Rover Diagnostics are ROS Messages defined by 6 Fields and an optiona
 | Field 5| Description |
 | :------:|:-----------------------------------|
 |0|No Error|
-|1| Information|
-|2| Minimal|
-|3|Caution|
-|4|Severe|
-|5|Emergency|
+|1|Debug|
+|2| Information|
+|3| Minimal|
+|4|Caution|
+|5|Severe|
+|6|Emergency|
 
 ## Field 6: Diagnostic_Message
 | Field 6| Description |
