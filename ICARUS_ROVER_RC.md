@@ -64,8 +64,8 @@ The ICARUS Rover Robot Controller is made up of an ODroid-X2 running LUbuntu and
 ## Matlab_Node
  * Used for simulation of Rover.  Generates Rover Pose and SonarScan (Simulated) and listens to Navigation Node for Path, and then moves Rover on Path.
  * Published Topics:
-   * ICARUS_Rover_Pose ([geometry_msgs/pose2D](http://docs.ros.org/api/geometry_msgs/html/msg/Pose2D.html))
-   * ICARUS_Sonar_Scan ([sensor_msgs::LaserScan](http://docs.ros.org/api/sensor_msgs/html/msg/LaserScan.html))
+   * ICARUS_SimRover_Pose ([geometry_msgs/pose2D](http://docs.ros.org/api/geometry_msgs/html/msg/Pose2D.html))
+   * ICARUS_SimSonar_Scan ([sensor_msgs::LaserScan](http://docs.ros.org/api/sensor_msgs/html/msg/LaserScan.html))
  * Subscribed Topics:
 
 ## usb_cam
