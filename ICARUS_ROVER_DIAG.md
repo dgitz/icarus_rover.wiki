@@ -33,6 +33,7 @@ The ICARUS Rover Diagnostics are ROS Messages defined by 6 Fields and an optiona
 |1|1|4|Sonic Controller Node|
 |1|1|5|Evolution Node|
 |1|1|6|Targeting Node|
+|1|1|7|Mapping Node|
 
 ## Field 4: Diagnostic_Type
 | Field 4 | Description |
@@ -46,7 +47,7 @@ The ICARUS Rover Diagnostics are ROS Messages defined by 6 Fields and an optiona
 |6|Data Storage|
 |9|General Error|
 
-## Field 5: Severity
+## Field 5: Level
 | Field 5| Description |
 | :------:|:-----------------------------------|
 |0|No Error|
@@ -55,7 +56,7 @@ The ICARUS Rover Diagnostics are ROS Messages defined by 6 Fields and an optiona
 |3| Minimal|
 |4|Caution|
 |5|Severe|
-|6|Emergency|
+|6|Fatal|
 
 ## Field 6: Diagnostic_Message
 | Field 6| Description |
@@ -68,3 +69,5 @@ The ICARUS Rover Diagnostics are ROS Messages defined by 6 Fields and an optiona
 |5|Missing Heartbeats |
 |6|Device not Present or Available|
 
+## Optional Field: Description
+For human readable.
