@@ -15,7 +15,7 @@ The ICARUS Rover Robot Controller is made up of an ODroid-X2 running LUbuntu and
  * Published Topics:
    * ICARUS_Motion_Controller_Diagnostics ([icarus_rover_rc::Diagnostic](https://github.com/dgitz/icarus_rover_rc/blob/master/msg/ICARUS_Diagnostic.msg))
    * ICARUS_Probe_Stats ([icarus_rover_rc::ICARUS_Probe_Status](https://github.com/dgitz/icarus_rover_rc/blob/master/msg/ICARUS_Probe_Status.msg))
-   * ICARUS_Rover_Odom ([nav_msgs/Odometry](http://docs.ros.org/api/nav_msgs/html/msg/Odometry.html))
+   * ICARUS_Rover_Pose ([geometry_msgs/pose2D](http://docs.ros.org/api/geometry_msgs/html/msg/Pose2D.html))
  * Subscribed Topics:
    * ICARUS_Probe_Command ([icarus_rover_rc::ICARUS_Probe_Command](https://github.com/dgitz/icarus_rover_rc/blob/master/msg/ICARUS_Probe_Command.msg))
    * ICARUS_Rover_Control ([sensor_msgs::Joy](http://docs.ros.org/indigo/api/sensor_msgs/html/msg/Joy.html))
