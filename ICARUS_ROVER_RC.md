@@ -39,6 +39,15 @@ The ICARUS Rover Robot Controller is made up of an ODroid-X2 running LUbuntu and
    * ICARUS_Rover_Pose ([geometry_msgs/pose2D](http://docs.ros.org/api/geometry_msgs/html/msg/Pose2D.html))
    * ICARUS_OccupancyGrid ([nav_msgs/OccupancyGrid](http://docs.ros.org/api/nav_msgs/html/msg/OccupancyGrid.html))
 
+## Mapping_Node
+  * Generates Occupancy Grid Map
+  * Published Topics:
+    * ICARUS_Mapping_Diagnostics ([icarus_rover_rc::Diagnostic](https://github.com/dgitz/icarus_rover_rc/blob/master/msg/ICARUS_Diagnostic.msg))
+    * ICARUS_OccupancyGrid ([nav_msgs/OccupancyGrid](http://docs.ros.org/api/nav_msgs/html/msg/OccupancyGrid.html))
+ * Subscribed Topics:
+   * ICARUS_Rover_Pose ([geometry_msgs/pose2D](http://docs.ros.org/api/geometry_msgs/html/msg/Pose2D.html))
+   * ICARUS_Sonar_Scan ([sensor_msgs::LaserScan](http://docs.ros.org/api/sensor_msgs/html/msg/LaserScan.html))
+
 ## Targeting Node
  * Generates Driving and Steering Commands based on relative pose between Robot and Target.
  * Published Topics:
@@ -50,13 +59,6 @@ The ICARUS Rover Robot Controller is made up of an ODroid-X2 running LUbuntu and
 ## Evolution Node
  * Published Topics:
    * ICARUS_Evolution_Diagnostics ([icarus_rover_rc::Diagnostic](https://github.com/dgitz/icarus_rover_rc/blob/master/msg/ICARUS_Diagnostic.msg))
- * Subscribed Topics:
-
-## Matlab_Node
- * Used for simulation of Rover.  Generates Rover Pose and SonarScan (Simulated) and listens to Navigation Node for Path, and then moves Rover on Path.
- * Published Topics:
-   * ICARUS_SimRover_Pose ([geometry_msgs/pose2D](http://docs.ros.org/api/geometry_msgs/html/msg/Pose2D.html))
-   * ICARUS_SimSonar_Scan ([sensor_msgs::LaserScan](http://docs.ros.org/api/sensor_msgs/html/msg/LaserScan.html))
  * Subscribed Topics:
 
 ## usb_cam
