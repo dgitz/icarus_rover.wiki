@@ -48,6 +48,9 @@ The ICARUS Rover Robot Controller is made up of an ODroid-X2 running LUbuntu and
   * Subscribed Topics:
    * ICARUS_Rover_Pose ([geometry_msgs/pose2D](http://docs.ros.org/api/geometry_msgs/html/msg/Pose2D.html))
    * ICARUS_Sonar_Scan ([sensor_msgs::LaserScan](http://docs.ros.org/api/sensor_msgs/html/msg/LaserScan.html))
+  -- OR -- 
+   * ICARUS_SimRover_Pose ([geometry_msgs/pose2D](http://docs.ros.org/api/geometry_msgs/html/msg/Pose2D.html))
+   * ICARUS_SimSonar_Scan ([sensor_msgs::LaserScan](http://docs.ros.org/api/sensor_msgs/html/msg/LaserScan.html))
 
 ## Targeting Node
  * Generates Driving and Steering Commands based on relative pose between Robot and Target.
