@@ -1,4 +1,5 @@
 # ICARUS Rover Matlab Simulator
+[Code Repository](https://github.com/dgitz/icarus_rover_sim)
 
 # ROS Nodes
 ## Mapping_Node
