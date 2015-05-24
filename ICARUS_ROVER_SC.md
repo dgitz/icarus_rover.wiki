@@ -1,5 +1,5 @@
 # ICARUS Rover Sonic Controller
-
+[Code Repository](https://github.com/dgitz/icarus_rover_sc)
 
 
 # Operation
