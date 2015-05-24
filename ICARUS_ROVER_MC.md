@@ -1,4 +1,5 @@
 # ICARUS Rover Motion Controller
+[Code Repository](https://github.com/dgitz/icarus_rover_mc)
 
 # Operation
 
