@@ -1,4 +1,6 @@
 # ICARUS Rover Robot Controller
+[Code Repository](https://github.com/dgitz/icarus_rover_rc)
+
 The ICARUS Rover Robot Controller is made up of an ODroid-X2 running LUbuntu and ROS Groovy. 
 
 ![](http://fast-robotics.com/wp-content/uploads/2015/05/201211151702013304.jpg)
