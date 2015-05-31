@@ -1,4 +1,5 @@
 * [Home](https://github.com/dgitz/icarus_rover/wiki)
+* [Theory](https://github.com/dgitz/icarus_rover/wiki/ICARUS_ROVER_THEORY)
 * Projects
   * [Obstacle Avoidance](https://github.com/dgitz/icarus_rover/wiki/ICARUS_ROVER_OA)
   * [Evolutionary Algorithm](https://github.com/dgitz/icarus_rover/wiki/ICARUS_ROVER_EA)
