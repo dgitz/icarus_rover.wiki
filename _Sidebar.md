@@ -15,7 +15,7 @@
     * [Sonic Controller](https://github.com/dgitz/icarus_rover/wiki/ICARUS_ROVER_SC)
   * Sensors
   * Actuators
-  * Power
+  * [Power](https://github.com/dgitz/icarus_rover/wiki/ICARUS_ROVER_POWER)
   * [Matlab Simulator](https://github.com/dgitz/icarus_rover/wiki/ICARUS_ROVER_MATLAB)
   * [Visualization](https://github.com/dgitz/icarus_rover/wiki/ICARUS_ROVER_VIZ)
 * [Diagnostics](https://github.com/dgitz/icarus_rover/wiki/ICARUS_ROVER_DIAG)
