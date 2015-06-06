@@ -42,6 +42,7 @@ The ICARUS Rover Robot Controller is made up of an ODroid-X2 running LUbuntu and
    * ICARUS_OccupancyGrid ([nav_msgs/OccupancyGrid](http://docs.ros.org/api/nav_msgs/html/msg/OccupancyGrid.html))
 
 ## Mapping_Node
+  * Substitute for gmapping?
   * Generates Occupancy Grid Map
   * Published Topics:
     * ICARUS_Mapping_Diagnostics ([icarus_rover_rc::Diagnostic](https://github.com/dgitz/icarus_rover_rc/blob/master/msg/ICARUS_Diagnostic.msg))
