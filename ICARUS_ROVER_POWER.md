@@ -1,5 +1,13 @@
 #ICARUS Rover Power Components
 
+# Main Battery 
+
+# 12V Speed Controller
+
+# 12V-5V Power Regulator
+
+[Turnigy 5A (8-26v) SBEC for Lipo](http://www.hobbyking.com/hobbyking/store/__10312__Turnigy_5A_8_26v_SBEC_for_Lipo.html)
+![](http://cdn.hobbyking.com/hobbyking/store/catalog/SBEC-26V(1).jpg)
 # Battery Charger
 
 # Battery Charger Power Supply
