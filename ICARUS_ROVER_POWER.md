@@ -1,5 +1,3 @@
-#ICARUS Rover Power Components
-
 # Main Battery 
 
 # 12V Speed Controller
