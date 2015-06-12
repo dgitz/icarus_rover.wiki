@@ -6,5 +6,11 @@
 * Perform autonomous rover recharging. [ICARUS_ROVER_RECHARGE](https://github.com/dgitz/icarus_rover/wiki/ICARUS_ROVER_RECHARGE)
 
 ![](http://fast-robotics.com/wp-content/uploads/2015/04/RoverModel_26April2015.png)
+
 ![](http://fast-robotics.com/wp-content/uploads/2015/04/RoverInEnvironment.png)
+
 ![](http://fast-robotics.com/wp-content/uploads/2015/04/2015-04-28-20.58.39.jpg)
+Electronics board laid out.  28-April-2015
+
+![](https://dl.dropboxusercontent.com/u/23040168/ROVER/CHASSIS/2015-06-11%2018.45.31.jpg)
+Electronics board and most components installed.  Missing battery and 5V Power Converters.  11-June-2015
