@@ -91,7 +91,7 @@ The ICARUS Rover Robot Controller is made up of an ODroid-X2 running LUbuntu and
 # Operation
 ## SSH Access
   1. Open a Putty Session
-  2. ssh to: 10.0.0.10
+  2. ssh to: 10.0.0.13
   3. Use linaro/linaro
 
 ## Serial Port Access
