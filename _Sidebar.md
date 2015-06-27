@@ -1,4 +1,5 @@
 * [Home](https://github.com/dgitz/icarus_rover/wiki)
+* [Architecture](https://github.com/dgitz/icarus_rover/wiki/ICARUS_ROVER_ARCHITECTURE)
 * [Theory](https://github.com/dgitz/icarus_rover/wiki/ICARUS_ROVER_THEORY)
 * Projects
   * [Obstacle Avoidance](https://github.com/dgitz/icarus_rover/wiki/ICARUS_ROVER_OA)
