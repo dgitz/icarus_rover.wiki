@@ -1,6 +1,7 @@
 # ICARUS Rover Motion Controller
 [Code Repository](https://github.com/dgitz/icarus_rover_mc)
 
+[Base Code: APM 2.5 APMRover2](https://github.com/diydrones/ardupilot/tree/ArduPlane-release/APMrover2)
 # Operation
 
 # Troubleshooting
