@@ -6,9 +6,9 @@ The ICARUS Rover Robot Controller is made up of an ODroid-X2 running LUbuntu and
 ![](http://fast-robotics.com/wp-content/uploads/2015/05/201211151702013304.jpg)
 
 # ROS Nodes
-## Main_Node
+## Robot_Controller_Node
+ * Main Node for the Robot Controller
  * Published Topics:
-   * ICARUS_Main_Diagnostics ([icarus_rover_rc::Diagnostic](https://github.com/dgitz/icarus_rover_rc/blob/master/msg/ICARUS_Diagnostic.msg))
  * Subscribed Topics:
 
 ## Motion_Controller_Node
@@ -65,7 +65,7 @@ The ICARUS Rover Robot Controller is made up of an ODroid-X2 running LUbuntu and
  * Subscribed Topics:
    * usb_cam/image_raw ([sensor_msgs::Image](http://docs.ros.org/api/sensor_msgs/html/msg/Image.html))
 
-## Evolution Node
+## Learning Node
  * Published Topics:
    * ICARUS_Evolution_Diagnostics ([icarus_rover_rc::Diagnostic](https://github.com/dgitz/icarus_rover_rc/blob/master/msg/ICARUS_Diagnostic.msg))
  * Subscribed Topics:
