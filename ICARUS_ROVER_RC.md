@@ -9,6 +9,7 @@ The ICARUS Rover Robot Controller is made up of an ODroid-X2 running LUbuntu and
 ## Robot_Controller_Node
  * Main Node for the Robot Controller
  * Published Topics:
+   *  ICARUS_Robot_Controller_Diagnostics ([icarus_rover_rc::Diagnostic](https://github.com/dgitz/icarus_rover_rc/blob/master/msg/ICARUS_Diagnostic.msg))
  * Subscribed Topics:
 
 ## Motion_Controller_Node
@@ -40,6 +41,7 @@ The ICARUS Rover Robot Controller is made up of an ODroid-X2 running LUbuntu and
  * Subscribed Topics:
    * ICARUS_Rover_Pose ([geometry_msgs/pose2D](http://docs.ros.org/api/geometry_msgs/html/msg/Pose2D.html))
    * ICARUS_OccupancyGrid ([nav_msgs/OccupancyGrid](http://docs.ros.org/api/nav_msgs/html/msg/OccupancyGrid.html))
+    * ICARUS_Rover_Odom ([nav_msgs/Odometry](http://docs.ros.org/api/nav_msgs/html/msg/Odometry.html))
 
 ## Mapping_Node
   * Substitute for gmapping?
