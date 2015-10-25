@@ -89,6 +89,17 @@ The ICARUS Rover Robot Controller is made up of an ODroid-X2 running LUbuntu and
    * ICARUS_Evolution_Diagnostics (icarus_rover_rc::Diagnostic)   
 
 
+# Launch Files
+## SimRover
+### Topic List
+    /Mapping_Node/ICARUS_Rover_GlobalPath
+    /Mapping_Node/ICARUS_SimOccupancyGrid
+    /Matlab_Node/ICARUS_SimRover_Goal
+    /Matlab_Node/ICARUS_SimRover_Pose
+    /Matlab_Node/ICARUS_SimSonar_Scan
+    /Motion_Controller_Node/ICARUS_Motion_Controller_Diagnostic
+    /Sonic_Controller_Node/ICARUS_Sonar_Scan
+    /Sonic_Controller_Node/ICARUS_Sonic_Controller_Diagnostic
 
 # Operation
 ## SSH Access
