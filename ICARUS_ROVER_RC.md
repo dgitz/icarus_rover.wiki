@@ -14,11 +14,13 @@ The ICARUS Rover Robot Controller is made up of an ODroid-X2 running LUbuntu and
 
 ## Motion_Controller_Node
  * Connects to Motion Controller via MAVLink.
+ * Calculates Local Path based off Global Path and Sonar Readings.
  * Transmits Driving and Steering Commands to the Motion Controller.
  * Receives GPS data from Motion Controller and converts to UTM.
  * Published Topics:
    * ICARUS_Motion_Controller_Diagnostics ([icarus_rover_rc::Diagnostic](https://github.com/dgitz/icarus_rover_rc/blob/master/msg/ICARUS_Diagnostic.msg))
    * ICARUS_Rover_Pose ([geometry_msgs/pose2D](http://docs.ros.org/api/geometry_msgs/html/msg/Pose2D.html))
+   * ICARUS_Sonar_Scan ([sensor_msgs/LaserScan](
  * Subscribed Topics:
    * ICARUS_Rover_Control ([sensor_msgs::Joy](http://docs.ros.org/indigo/api/sensor_msgs/html/msg/Joy.html))
    * ICARUS_SimRover_Pose ([geometry_msgs/pose2D](http://docs.ros.org/api/geometry_msgs/html/msg/Pose2D.html))
@@ -43,7 +45,6 @@ The ICARUS Rover Robot Controller is made up of an ODroid-X2 running LUbuntu and
  * Subscribed Topics:
    * ICARUS_Rover_Pose ([geometry_msgs/pose2D](http://docs.ros.org/api/geometry_msgs/html/msg/Pose2D.html))
    * ICARUS_OccupancyGrid ([nav_msgs/OccupancyGrid](http://docs.ros.org/api/nav_msgs/html/msg/OccupancyGrid.html))
-    * ICARUS_Rover_Odom ([nav_msgs/Odometry](http://docs.ros.org/api/nav_msgs/html/msg/Odometry.html))
 
 ## Mapping_Node
   * Substitute for gmapping?
