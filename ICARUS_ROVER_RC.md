@@ -6,16 +6,16 @@ The ICARUS Rover Robot Controller is made up of an ODroid-X2 running LUbuntu and
 ![](http://fast-robotics.com/wp-content/uploads/2015/05/201211151702013304.jpg)
 
 # ROS Nodes
-## Robot_Controller_Node
- * Main Node for the Robot Controller
+## Mavlink_Node
+ * Connects Robot Controller to Motion Controller through MAVLink
+ * Reads various MAVLink Messages (currently only using GPS and VFR)
+ * Sends RC Commands
  * Published Topics:
-   *  ICARUS_Robot_Controller_Diagnostics ([icarus_rover_rc::Diagnostic](https://github.com/dgitz/icarus_rover_rc/blob/master/msg/ICARUS_Diagnostic.msg))
  * Subscribed Topics:
 
 ## Motion_Controller_Node
- * Connects to Motion Controller via MAVLink.
  * Calculates Local Path based off Global Path and Sonar Readings.
- * Transmits Driving and Steering Commands to the Motion Controller.
+ * Calculates Driving and Steering Commands.
  * Receives GPS data from Motion Controller and converts to UTM.
  * Published Topics:
    * ICARUS_Motion_Controller_Diagnostics ([icarus_rover_rc::Diagnostic](https://github.com/dgitz/icarus_rover_rc/blob/master/msg/ICARUS_Diagnostic.msg))
@@ -50,7 +50,6 @@ The ICARUS Rover Robot Controller is made up of an ODroid-X2 running LUbuntu and
    
 
 ## Mapping_Node
-  * Substitute for gmapping?
   * Generates Occupancy Grid Map
   * Published Topics:
     * ICARUS_Mapping_Diagnostics ([icarus_rover_rc::Diagnostic](https://github.com/dgitz/icarus_rover_rc/blob/master/msg/ICARUS_Diagnostic.msg)
@@ -59,9 +58,7 @@ The ICARUS Rover Robot Controller is made up of an ODroid-X2 running LUbuntu and
     * ICARUS_Rover_GlobalPath ([nav_msgs/Path](http://docs.ros.org/indigo/api/nav_msgs/html/msg/Path.html))
   * Subscribed Topics:
    * ICARUS_Sonar_Scan ([sensor_msgs::LaserScan](http://docs.ros.org/api/sensor_msgs/html/msg/LaserScan.html))
-  -- OR -- 
-   * ICARUS_SimSonar_Scan ([sensor_msgs::LaserScan](http://docs.ros.org/api/sensor_msgs/html/msg/LaserScan.html))
-
+   * ICARUS_Rover_Goal ([geometry_msgs::Pose2D])
 ## Targeting Node
  * Generates Driving and Steering Commands based on relative pose between Robot and Target.
  * Published Topics:
@@ -69,16 +66,6 @@ The ICARUS Rover Robot Controller is made up of an ODroid-X2 running LUbuntu and
    * ICARUS_Target_Status ([icarus_rover_rc::ICARUS_Target_Status](https://github.com/dgitz/icarus_rover_rc/blob/master/msg/ICARUS_Target_Status.msg))
  * Subscribed Topics:
    * usb_cam/image_raw ([sensor_msgs::Image](http://docs.ros.org/api/sensor_msgs/html/msg/Image.html))
-
-## Learning Node
- * Published Topics:
-   * ICARUS_Evolution_Diagnostics ([icarus_rover_rc::Diagnostic](https://github.com/dgitz/icarus_rover_rc/blob/master/msg/ICARUS_Diagnostic.msg))
- * Subscribed Topics:
-
-## usb_cam
-  * Published Topics:
-    * usb_cam/image_raw ([sensor_msgs::Image](http://docs.ros.org/api/sensor_msgs/html/msg/Image.html))
-  * Subscribed Topics: None
 
 ## Diagnostics_Node
  * Listens to all Diagnostic Messages and outputs to Diagnostics Controller to control Diagnostics Controller LCD and Diagnostic LED's.
@@ -93,16 +80,10 @@ The ICARUS Rover Robot Controller is made up of an ODroid-X2 running LUbuntu and
 
 
 # Launch Files
+
 ## SimRover
-### Topic List
-    /Mapping_Node/ICARUS_Rover_GlobalPath
-    /Mapping_Node/ICARUS_SimOccupancyGrid
-    /Matlab_Node/ICARUS_SimRover_Goal
-    /Matlab_Node/ICARUS_SimRover_Pose
-    /Matlab_Node/ICARUS_SimSonar_Scan
-    /Motion_Controller_Node/ICARUS_Motion_Controller_Diagnostic
-    /Sonic_Controller_Node/ICARUS_Sonar_Scan
-    /Sonic_Controller_Node/ICARUS_Sonic_Controller_Diagnostic
+
+## LiveRover
 
 # Operation
 ## SSH Access
