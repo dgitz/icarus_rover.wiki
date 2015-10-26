@@ -82,6 +82,13 @@ The ICARUS Rover Robot Controller is made up of an ODroid-X2 running LUbuntu and
 # Launch Files
 
 ## SimRover
+https://github.com/dgitz/icarus_rover_rc/blob/master/launch/Launch_SimRover.launch
+### Parameters
+  1. DEBUG_MODE:
+  1. LOGGING_ENABLED:
+  1. Operation_Mode:
+  
+
 
 ## LiveRover
 
