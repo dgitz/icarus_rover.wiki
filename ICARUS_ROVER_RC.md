@@ -20,15 +20,14 @@ The ICARUS Rover Robot Controller is made up of an ODroid-X2 running LUbuntu and
  * Published Topics:
    * ICARUS_Motion_Controller_Diagnostics ([icarus_rover_rc::Diagnostic](https://github.com/dgitz/icarus_rover_rc/blob/master/msg/ICARUS_Diagnostic.msg))
    * ICARUS_Rover_Pose ([geometry_msgs/pose2D](http://docs.ros.org/api/geometry_msgs/html/msg/Pose2D.html))
-   * ICARUS_Rover_Command ([sensor_msgs::Joy](http://docs.ros.org/indigo/api/sensor_msgs/html/msg/Joy.html)) 
    * send_rc ([icarus_rover_rc::RC])
  * Subscribed Topics:
-   * ICARUS_Rover_RemoteControl ([sensor_msgs::Joy](http://docs.ros.org/indigo/api/sensor_msgs/html/msg/Joy.html))
+   * ICARUS_Rover_Command ([sensor_msgs::Joy](http://docs.ros.org/indigo/api/sensor_msgs/html/msg/Joy.html))
    * ICARUS_SimRover_Pose ([geometry_msgs/pose2D](http://docs.ros.org/api/geometry_msgs/html/msg/Pose2D.html))
-   * ICARUS_Sonar_Scan ([sensor_msgs::LaserScan](http://docs.ros.org/api/sensor_msgs/html/msg/LaserScan.html))
    * gps ([sensor_msgs::NavSatFix])
    * vfr_hud ([icarus_rover_rc::VFR_HUD])
    * ICARUS_Rover_GlobalPath ([nav_msgs::Path])
+
 ## Sonic_Controller_Node 
  * Receives Sonic Messages from the Sonic Controller.
  * Builds Sonar Scan Message
@@ -43,11 +42,12 @@ The ICARUS Rover Robot Controller is made up of an ODroid-X2 running LUbuntu and
  * Generates Driving and Steering Commands.
  * Published Topics:
    * ICARUS_Navigation_Diagnostics ([icarus_rover_rc::Diagnostic](https://github.com/dgitz/icarus_rover_rc/blob/master/msg/ICARUS_Diagnostic.msg))
-   * ICARUS_Path ([nav_msgs/Path](http://docs.ros.org/indigo/api/nav_msgs/html/msg/Path.html))
    * ICARUS_Rover_Control ([sensor_msgs::Joy](http://docs.ros.org/indigo/api/sensor_msgs/html/msg/Joy.html))
  * Subscribed Topics:
    * ICARUS_Rover_Pose ([geometry_msgs/pose2D](http://docs.ros.org/api/geometry_msgs/html/msg/Pose2D.html))
-   * ICARUS_OccupancyGrid ([nav_msgs/OccupancyGrid](http://docs.ros.org/api/nav_msgs/html/msg/OccupancyGrid.html))
+   * ICARUS_Sonar_Scan ([sensor_msgs::LaserScan](http://docs.ros.org/api/sensor_msgs/html/msg/LaserScan.html))
+   * ICARUS_Rover_GlobalPath ([nav_msgs/Path](http://docs.ros.org/indigo/api/nav_msgs/html/msg/Path.html))
+   
 
 ## Mapping_Node
   * Substitute for gmapping?
@@ -56,8 +56,8 @@ The ICARUS Rover Robot Controller is made up of an ODroid-X2 running LUbuntu and
     * ICARUS_Mapping_Diagnostics ([icarus_rover_rc::Diagnostic](https://github.com/dgitz/icarus_rover_rc/blob/master/msg/ICARUS_Diagnostic.msg)
     * map ([nav_msgs/OccupancyGrid](http://docs.ros.org/jade/api/nav_msgs/html/msg/OccupancyGrid.html)
     * map_metadata ([nav_msgs/MapMetaData](http://docs.ros.org/api/nav_msgs/html/msg/MapMetaData.html)
+    * ICARUS_Rover_GlobalPath ([nav_msgs/Path](http://docs.ros.org/indigo/api/nav_msgs/html/msg/Path.html))
   * Subscribed Topics:
-   * tf
    * ICARUS_Sonar_Scan ([sensor_msgs::LaserScan](http://docs.ros.org/api/sensor_msgs/html/msg/LaserScan.html))
   -- OR -- 
    * ICARUS_SimSonar_Scan ([sensor_msgs::LaserScan](http://docs.ros.org/api/sensor_msgs/html/msg/LaserScan.html))
