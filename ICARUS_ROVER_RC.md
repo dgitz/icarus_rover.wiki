@@ -67,6 +67,11 @@ The ICARUS Rover Robot Controller is made up of an ODroid-X2 running LUbuntu and
  * Subscribed Topics:
    * usb_cam/image_raw ([sensor_msgs::Image](http://docs.ros.org/api/sensor_msgs/html/msg/Image.html))
 
+## Matlab_Node
+ * All Simulation
+ * Published Topics:
+   * ICARUS_State ([std_msgs::int32](http://docs.ros.org/api/std_msgs/html/msg/Int32.html))
+ * Subscribed Topics:
 ## Diagnostics_Node
  * Listens to all Diagnostic Messages and outputs to Diagnostics Controller to control Diagnostics Controller LCD and Diagnostic LED's.
  * Published Topics:
