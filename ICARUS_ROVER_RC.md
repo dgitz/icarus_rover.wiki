@@ -6,6 +6,13 @@ The ICARUS Rover Robot Controller is made up of an ODroid-X2 running LUbuntu and
 ![](http://fast-robotics.com/wp-content/uploads/2015/05/201211151702013304.jpg)
 
 # ROS Nodes
+## Robot Controller Node
+ * Robot Controller stuff
+ * Published Topics:
+    * ICARUS_State ([std_msgs::int32](http://docs.ros.org/api/std_msgs/html/msg/Int32.html))
+ * Subscribed Topics:
+    * ICARUS_State ([std_msgs::int32](http://docs.ros.org/api/std_msgs/html/msg/Int32.html))
+
 ## Mavlink_Node
  * Connects Robot Controller to Motion Controller through MAVLink
  * Reads various MAVLink Messages (currently only using GPS and VFR)
@@ -72,6 +79,7 @@ The ICARUS Rover Robot Controller is made up of an ODroid-X2 running LUbuntu and
  * Published Topics:
    * ICARUS_State ([std_msgs::int32](http://docs.ros.org/api/std_msgs/html/msg/Int32.html))
  * Subscribed Topics:
+   * ICARUS_State ([std_msgs::int32](http://docs.ros.org/api/std_msgs/html/msg/Int32.html))
 
 ## Diagnostics_Node
  * Listens to all Diagnostic Messages and outputs to Diagnostics Controller to control Diagnostics Controller LCD and Diagnostic LED's.
