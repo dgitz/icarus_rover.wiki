@@ -7,5 +7,5 @@
  * Tune Gene for Steering Heading (Target only)
 
 ### Stage 2
- * Goal is at a random point, from ([-1,1],[5,9])
+ * Goal is at a random point, from ([-2,2],[5,9])
  * Tune Gene for Steering Heading (Target only)
