@@ -23,7 +23,7 @@
 
 ### Stage 5
  * Goal is at fixed point (0,10)
- * 1 Obstacle is present, at (0,5) with diameter = 2
+ * 4 Obstacle is present, at (0,5), (0,-5),(-5,0),(5,0) with diameter = 2
  * Tune Genes:
     * Steering Heading (Target + Front Sonar Beams)
     * Throttle (Target Only)
