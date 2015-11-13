@@ -20,3 +20,11 @@
     * Steering Heading (Target Only)
     * Throttle (Target Only)
     * Path Look-Ahead Distance Factor 
+
+### Stage 5
+ * Goal is at fixed point (0,10)
+ * 1 Obstacle is present, at (0,5) with diameter = 2
+ * Tune Genes:
+    * Steering Heading (Target + Front Sonar Beams)
+    * Throttle (Target Only)
+    * Path Look-Ahead Distance Factor 
