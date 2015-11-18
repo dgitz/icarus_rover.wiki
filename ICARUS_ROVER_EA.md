@@ -33,14 +33,7 @@
  * Goal is at fixed point (0,10)
  * 4 Obstacle is present, at (0,5), (0,-5),(-5,0),(5,0) with diameter = 2
  * Tune Genes:
-    * Steering Heading (Target + All Sonar Beams)
-    * Throttle (Target Only)
+    * Steering Heading (Target + Front Sonar Beams)
+    * Throttle (Target + Front Sonar Beams)
     * Path Look-Ahead Distance Factor 
 
-### Stage 7
- * Goal is at fixed point random point
- * Random number of obstacles at a specified density
- * Tune Genes:
-    * Steering Heading (Target + All Sonar Beams)
-    * Throttle (Target Only)
-    * Path Look-Ahead Distance Factor 
