@@ -1,4 +1,11 @@
 # ICARUS_ROVER_EA
+## Trials
+
+### Trial 1
+1. 100 Points per Sonar Beam
+1. 5 Sonar Sensors total
+1. Population Size = 20
+
 
 ## Learning Stages
 
