@@ -45,3 +45,18 @@
     * Throttle (Target + Front Sonar Beams)
     * Path Look-Ahead Distance Factor 
 
+### Stage 8
+ * Goal is at fixed point (0,10)
+ * 4 Obstacle is present, at (0,5), (0,-5),(-5,0),(5,0) with diameter = 2
+ * Tune Genes:
+    * Steering Heading (Target + All Sonar Beams)
+    * Throttle (Target + All Sonar Beams)
+    * Path Look-Ahead Distance Factor 
+
+### Stage 9
+ * Goal is at random point
+ * Random number of obstacles
+ * Tune Genes:
+    * Steering Heading (Target + All Sonar Beams)
+    * Throttle (Target + All Sonar Beams)
+    * Path Look-Ahead Distance Factor 
