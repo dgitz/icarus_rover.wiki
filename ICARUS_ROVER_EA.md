@@ -6,6 +6,11 @@
 1. 5 Sonar Sensors total
 1. Population Size = 20
 
+### Trial 2
+1. 10 Points per Sonar Beam
+1. 13 Sonar Sensors total
+1. Population Size = 50
+
 
 ## Learning Stages
 
