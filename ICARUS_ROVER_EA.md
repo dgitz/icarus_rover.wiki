@@ -68,6 +68,10 @@
 ### Stage 9
  * Goal is at random point
  * Random number of obstacles
+   * Density: .05
+   * Min Diameter: .1
+   * Max Diameter: .25
+   * Max Count: 5
  * Tune Genes:
     * Steering Heading (Target + All Sonar Beams)
     * Throttle (Target + All Sonar Beams)
