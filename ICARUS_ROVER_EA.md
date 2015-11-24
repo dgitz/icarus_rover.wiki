@@ -15,6 +15,7 @@
 ## Learning Stages
 
 ### Stage 1
+ * Time Threshold: 25 seconds.
  * Goal is at a fixed point (3,7)
  * Tune Genes:
     * Steering Heading (Target + Front Sonar Beams)
