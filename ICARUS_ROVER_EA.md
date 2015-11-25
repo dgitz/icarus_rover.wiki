@@ -15,6 +15,7 @@
 ## Learning Stages
 
 ### Stage 1
+ * Pm = 0.25
  * Time Threshold: 25 seconds.
  * Goal is at a fixed point (3,7)
  * Tune Genes:
@@ -23,11 +24,13 @@
     * Path Look-Ahead Distance Factor 
 
 ### Stage 2
+ * Pm = 0.1
+ * Time Threshold: 50 seconds.
  * Goal is at fixed point (0,10)
  * 4 Obstacle is present, at (0,5), (0,-5),(-5,0),(5,0) with diameter = 2
  * Tune Genes:
-    * Steering Heading (Target + Front Sonar Beams)
-    * Throttle (Target Only)
+    * Steering Heading (Target + 3 Front Sonar Beams)
+    * Throttle (Target + 3 Front Sonar Beams)
     * Path Look-Ahead Distance Factor 
 
 ### Stage 6
