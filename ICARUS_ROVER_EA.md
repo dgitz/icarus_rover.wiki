@@ -30,7 +30,7 @@
  * 4 Obstacle is present, at (0,5), (0,-5),(-5,0),(5,0) with diameter = 2
  * Tune Genes:
     * Steering Heading (Target + 3 Front Sonar Beams)
-    * Throttle (Target + 3 Front Sonar Beams)
+    * Throttle (Target Only)
     * Path Look-Ahead Distance Factor 
 
 ### Stage 3
