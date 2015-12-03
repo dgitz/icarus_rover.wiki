@@ -109,7 +109,7 @@ https://github.com/dgitz/icarus_rover_rc/blob/master/launch/Launch_SimRover.laun
 # Operation
 ## SSH Access
   1. Open a Putty Session
-  2. ssh to: 10.0.0.13
+  2. ssh to: 192.168.1.9
   3. Use linaro/linaro
 
 ## Serial Port Access
