@@ -27,10 +27,10 @@
  * Pm = 0.1
  * Time Threshold: 50 seconds.
  * Goal is at fixed point (0,10)
- * 4 Obstacle is present, at (0,5), (0,-5),(-5,0),(5,0) with diameter = 2
+ * 5 Obstacle is present, at (-2.5,5), (2.5,5), (0,-5),(-5,0),(5,0) with diameter = 2
  * Tune Genes:
     * Steering Heading (Target + 3 Front Sonar Beams)
-    * Throttle (Target Only)
+    * Throttle (Target + 3 Front Sonar Beams)
     * Path Look-Ahead Distance Factor 
 
 ### Stage 3
