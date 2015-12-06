@@ -29,6 +29,7 @@
  * Time Threshold: 50 seconds.
  * Goal is at fixed point (0,10)
  * 5 Obstacle is present, at (-2.5,5), (2.5,5), (0,-5),(-5,0),(5,0) with diameter = 2
+ * Obstacle Density: 1.7%
  * Tune Genes:
     * Steering Heading (Target + Front Left Sonar Beam, Front Right Sonar Beam)
     * Throttle (Target + Front Sonar Beam)
@@ -40,11 +41,24 @@
  * Time Threshold: 180 seconds.
  * Goal is at fixed point (10,10)
  * Grid of Obstacles placed at equal intervals
+ * Obstacle Density: 3.14%
  * Tune Genes:
     * Steering Heading (Target + Front Left Sonar Beam, Front Right Sonar Beam)
     * Throttle (Target + Front Sonar Beam)
     * Path Look-Ahead Distance Factor 
 ![](https://dl.dropboxusercontent.com/u/23040168/icarus_rover/media/development/evolutionlearning/Trial_2/Matlab_EA_Stage3.png)
+
+### Stage 4
+ * Pm = 0.1
+ * Time Threshold: 180 seconds.
+ * Goal is at fixed point (10,10)
+ * Random Obstacles
+ * Obstacle Density: ?
+ * Tune Genes:
+    * Steering Heading (Target + Front Left Sonar Beam, Front Right Sonar Beam)
+    * Throttle (Target + Front Sonar Beam)
+    * Path Look-Ahead Distance Factor 
+![](https://dl.dropboxusercontent.com/u/23040168/icarus_rover/media/development/evolutionlearning/Trial_2/Matlab_EA_Stage4.png)
 
 ### Stage 6
  * Goal is at fixed point (0,10)
