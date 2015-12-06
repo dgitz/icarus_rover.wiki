@@ -60,38 +60,3 @@
     * Path Look-Ahead Distance Factor 
 ![](https://dl.dropboxusercontent.com/u/23040168/icarus_rover/media/development/evolutionlearning/Trial_2/Matlab_EA_Stage4.png)
 
-### Stage 6
- * Goal is at fixed point (0,10)
- * 4 Obstacle is present, at (0,5), (0,-5),(-5,0),(5,0) with diameter = 2
- * Tune Genes:
-    * Steering Heading (Target + Front Sonar Beams)
-    * Throttle (Target + Front Sonar Beams)
-    * Path Look-Ahead Distance Factor 
-
-### Stage 7
- * Goal is at fixed point (0,10)
- * 4 Obstacle is present, at (0,5), (0,-5),(-5,0),(5,0) with diameter = 2
- * Tune Genes:
-    * Steering Heading (Target + All Sonar Beams)
-    * Throttle (Target + Front Sonar Beams)
-    * Path Look-Ahead Distance Factor 
-
-### Stage 8
- * Goal is at fixed point (0,10)
- * 4 Obstacle is present, at (0,5), (0,-5),(-5,0),(5,0) with diameter = 2
- * Tune Genes:
-    * Steering Heading (Target + All Sonar Beams)
-    * Throttle (Target + All Sonar Beams)
-    * Path Look-Ahead Distance Factor 
-
-### Stage 9
- * Goal is at random point
- * Random number of obstacles
-   * Density: .05
-   * Min Diameter: .1
-   * Max Diameter: .25
-   * Max Count: 5
- * Tune Genes:
-    * Steering Heading (Target + All Sonar Beams)
-    * Throttle (Target + All Sonar Beams)
-    * Path Look-Ahead Distance Factor 
