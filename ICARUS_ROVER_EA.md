@@ -60,3 +60,14 @@
     * Path Look-Ahead Distance Factor 
 ![](https://dl.dropboxusercontent.com/u/23040168/icarus_rover/media/development/evolutionlearning/Trial_2/Matlab_EA_Stage4.png)
 
+### Stage 5
+ * Pm = 0.1
+ * Time Threshold: 180 seconds.
+ * Goal is at fixed point (10,-10)
+ * Random Obstacles
+ * Obstacle Density: 20.0%
+ * Tune Genes:
+    * Steering Heading (Target + Front Left Sonar Beam, Front Right Sonar Beam)
+    * Throttle (Target + Front Sonar Beam)
+    * Path Look-Ahead Distance Factor 
+![](https://dl.dropboxusercontent.com/u/23040168/icarus_rover/media/development/evolutionlearning/Trial_2/Matlab_EA_Stage5.png)
