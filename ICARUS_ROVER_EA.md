@@ -31,8 +31,8 @@
  * 5 Obstacle is present, at (-2.5,5), (2.5,5), (0,-5),(-5,0),(5,0) with diameter = 2
  * Obstacle Density: 1.7%
  * Tune Genes:
-    * Steering Heading (Target + Front Left Sonar Beam, Front Right Sonar Beam)
-    * Throttle (Target + Front Sonar Beam)
+    * Steering Heading (Target + Sonar Beams 6,8)
+    * Throttle (Target + Sonar Beam 7)
     * Path Look-Ahead Distance Factor 
 ![](https://dl.dropboxusercontent.com/u/23040168/icarus_rover/media/development/evolutionlearning/Trial_2/Matlab_EA_Stage2.png)
 
@@ -43,8 +43,8 @@
  * Grid of Obstacles placed at equal intervals
  * Obstacle Density: 3.14%
  * Tune Genes:
-    * Steering Heading (Target + Front Left Sonar Beam, Front Right Sonar Beam)
-    * Throttle (Target + Front Sonar Beam)
+    * Steering Heading (Target + Sonar Beams 5,6,7,9))
+    * Throttle (Target + Sonar Beams 6,7,8)
     * Path Look-Ahead Distance Factor 
 ![](https://dl.dropboxusercontent.com/u/23040168/icarus_rover/media/development/evolutionlearning/Trial_2/Matlab_EA_Stage3.png)
 
