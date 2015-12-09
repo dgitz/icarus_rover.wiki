@@ -1,4 +1,8 @@
 # ICARUS_ROVER_EA
+## Early Videos
+[EA Stage 2](https://youtu.be/9-0aoI1ypAc)
+[EA Stage 3 Extended](https://youtu.be/qaKHvSgZdb8)
+[EA Stage 3 w/ Explanation]( https://youtu.be/w_1Q8Uw_i_A)
 ## Trials
 
 ### Trial 1
