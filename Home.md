@@ -1,4 +1,5 @@
-![](http://fast-robotics.com/wp-content/uploads/2015/04/rover_26April2015.jpg)
+![](https://dl.dropboxusercontent.com/u/23040168/icarus_rover/media/ShowOff/IsoView1.jpg)
+[More Pictures](https://www.dropbox.com/sh/xqt166dl8nu3lep/AAC5EqOfp8q3kuG29PimxJKya?dl=0)
 # Objectives
 * Perform Obstacle Avoidance on a ground-based Rover in a dense environment. [ICARUS_ROVER_OA](https://github.com/dgitz/icarus_rover/wiki/ICARUS_ROVER_OA)
 * Tune Obstacle Avoidance parameters with Evolutionary Algorithms. [ICARUS_ROVER_EA](https://github.com/dgitz/icarus_rover/wiki/ICARUS_ROVER_EA)
