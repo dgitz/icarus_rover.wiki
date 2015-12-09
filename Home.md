@@ -1,5 +1,7 @@
 ![](https://dl.dropboxusercontent.com/u/23040168/icarus_rover/media/ShowOff/IsoView1.jpg)
 [More Pictures](https://www.dropbox.com/sh/xqt166dl8nu3lep/AAC5EqOfp8q3kuG29PimxJKya?dl=0)
+# Videos
+[Safety Systems and Indicators](https://www.youtube.com/watch?v=S5JWPhpmVBY&feature=youtu.be)
 # Objectives
 * Perform Obstacle Avoidance on a ground-based Rover in a dense environment. [ICARUS_ROVER_OA](https://github.com/dgitz/icarus_rover/wiki/ICARUS_ROVER_OA)
 * Tune Obstacle Avoidance parameters with Evolutionary Algorithms. [ICARUS_ROVER_EA](https://github.com/dgitz/icarus_rover/wiki/ICARUS_ROVER_EA)
