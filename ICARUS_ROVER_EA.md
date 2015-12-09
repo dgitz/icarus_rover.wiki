@@ -69,7 +69,7 @@
  * Time Threshold: 180 seconds.
  * Goal is at fixed point (10,-10)
  * Random Obstacles
- * Obstacle Density: 20.0%
+ * Obstacle Density: 10.0%
  * Tune Genes:
     * Steering Heading (Target + Front Left Sonar Beam, Front Right Sonar Beam)
     * Throttle (Target + Front Sonar Beam)
