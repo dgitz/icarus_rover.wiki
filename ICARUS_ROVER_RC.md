@@ -13,6 +13,13 @@ The ICARUS Rover Robot Controller is made up of an ODroid-X2 running LUbuntu and
 * Arm/Disarm: RC
 * Motion: RC
 
+* Robot Controller Node: MANUAL
+* Navigation Controller Node: MANUAL
+* Motion Controller Node: MANUAL
+* Sonic Controller Node: MANUAL
+* Mapping Node: MANUAL
+* Mavlink Node: N/A
+
 ## SIM
 https://github.com/dgitz/icarus_rover_rc/blob/master/launch/Launch_SimRover.launch
 * Sonar Scan: Matlab
@@ -21,6 +28,13 @@ https://github.com/dgitz/icarus_rover_rc/blob/master/launch/Launch_SimRover.laun
 * Arm/Disarm: N/A
 * Motion: Matlab
 
+* Robot Controller Node: SIM
+* Navigation Controller Node: SIM
+* Motion Controller Node: SIM
+* Sonic Controller Node: SIM
+* Mapping Node: SIM
+* Mavlink Node: N/A
+
 ## HYBRID
 * Sonar Scan: Matlab
 * Map Building: ROS
@@ -28,13 +42,27 @@ https://github.com/dgitz/icarus_rover_rc/blob/master/launch/Launch_SimRover.laun
 * Arm/Disarm: RC
 * Motion: Matlab/ROS
 
-## LIVE
+* Robot Controller Node: AUTO
+* Navigation Controller Node: AUTO
+* Motion Controller Node: AUTO
+* Sonic Controller Node: SIM
+* Mapping Node: AUTO
+* Mavlink Node: N/A
+
+## AUTO
 * Sonar Scan: Matlab (Training); ROS (Validation)
 * Map Building: ROS
 * Path Generation: ROS
 * Arm/Disarm: RC
 * Motion: Matlab (Training); ROS (Validation)
   
+* Robot Controller Node: AUTO
+* Navigation Controller Node: AUTO
+* Motion Controller Node: AUTO
+* Sonic Controller Node: AUTO
+* Mapping Node: AUTO
+* Mavlink Node: N/A
+
 # ROS Nodes
 ## Robot Controller Node
  * Robot Controller stuff
