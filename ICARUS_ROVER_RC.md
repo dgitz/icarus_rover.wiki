@@ -12,9 +12,9 @@ The ICARUS Rover Robot Controller is made up of an ODroid-X2 running LUbuntu and
 * Path Generation: ROS
 * Arm/Disarm: RC
 * Motion: RC
+
 ## SIM
 https://github.com/dgitz/icarus_rover_rc/blob/master/launch/Launch_SimRover.launch
-
 * Sonar Scan: Matlab
 * Map Building: ROS
 * Path Generation: ROS
