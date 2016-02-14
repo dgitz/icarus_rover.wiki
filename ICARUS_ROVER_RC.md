@@ -7,20 +7,25 @@ The ICARUS Rover Robot Controller is made up of an ODroid-X2 running LUbuntu and
 
 # Launch Files
 ## MANUAL
+Purpose: Run System with person in command.
+
 * Sonar Scan: ROS
 * Map Building: ROS
 * Path Generation: ROS
 * Arm/Disarm: RC
 * Motion: RC
 
-* Robot Controller Node: MANUAL
-* Navigation Controller Node: MANUAL
-* Motion Controller Node: MANUAL
-* Sonic Controller Node: MANUAL
-* Mapping Node: MANUAL
-* Mavlink Node: N/A
+|   _Node_                |    _Mode_      |
+|:-----------------------:|:--------------:|
+|Robot Controller         | MANUAL |
+| Navigation Controller   | MANUAL |
+| Motion Controller       | MANUAL |
+| Sonic Controller        | MANUAL |
+| Mapping | MANUAL |
+| Mavlink | N/A |
 
 ## SIM
+Purpose: Run Simulation (Training) with Matlab in command.
 https://github.com/dgitz/icarus_rover_rc/blob/master/launch/Launch_SimRover.launch
 * Sonar Scan: Matlab
 * Map Building: ROS
@@ -28,40 +33,50 @@ https://github.com/dgitz/icarus_rover_rc/blob/master/launch/Launch_SimRover.laun
 * Arm/Disarm: N/A
 * Motion: Matlab
 
-* Robot Controller Node: SIM
-* Navigation Controller Node: SIM
-* Motion Controller Node: SIM
-* Sonic Controller Node: SIM
-* Mapping Node: SIM
-* Mavlink Node: N/A
+|   _Node_                |    _Mode_      |
+|:-----------------------:|:--------------:|
+|Robot Controller         | SIM            |
+| Navigation Controller   | SIM |
+| Motion Controller       | SIM |
+| Sonic Controller        | SIM |
+| Mapping | SIM |
+| Mavlink | N/A |
 
 ## HYBRID
+Purpose: Run System with Matlab generating Sensor Data, ROS executing commands including Motion, and Person in command of Arm/Disarm.  Simulation can be in _Manual Control_ or _Auto Navigation_ Mode.  When Simulation is in _Manual Control_, Robot executes drive movements based on where Simulation says it is based on Manual movements.  When Simulation is in _Auto Navigation_ Mode, Robot executes drive movements based on where Simulation says it is, Simulation updates movements based on its own generated drive commands.
+
 * Sonar Scan: Matlab
 * Map Building: ROS
 * Path Generation: ROS
 * Arm/Disarm: RC
 * Motion: Matlab/ROS
 
-* Robot Controller Node: AUTO
-* Navigation Controller Node: AUTO
-* Motion Controller Node: AUTO
-* Sonic Controller Node: SIM
-* Mapping Node: AUTO
-* Mavlink Node: N/A
+|   _Node_                |    _Mode_      |
+|:-----------------------:|:--------------:|
+|Robot Controller         | AUTO |
+| Navigation Controller   | AUTO |
+| Motion Controller       | HYBRID |
+| Sonic Controller        | SIM |
+| Mapping | AUTO |
+| Mavlink | N/A |
 
 ## AUTO
+Purpose: System executes in full Autonomous mode.
 * Sonar Scan: Matlab (Training); ROS (Validation)
 * Map Building: ROS
 * Path Generation: ROS
 * Arm/Disarm: RC
 * Motion: Matlab (Training); ROS (Validation)
   
-* Robot Controller Node: AUTO
-* Navigation Controller Node: AUTO
-* Motion Controller Node: AUTO
-* Sonic Controller Node: AUTO
-* Mapping Node: AUTO
-* Mavlink Node: N/A
+|   _Node_                |    _Mode_      |
+|:-----------------------:|:--------------:|
+|Robot Controller         | AUTO |
+| Navigation Controller   | AUTO |
+| Motion Controller       | AUTO |
+| Sonic Controller        | AUTO |
+| Mapping | AUTO |
+| Mavlink | N/A |
+
 
 # ROS Nodes
 ## Robot Controller Node
