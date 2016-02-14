@@ -5,6 +5,36 @@ The ICARUS Rover Robot Controller is made up of an ODroid-X2 running LUbuntu and
 
 ![](http://fast-robotics.com/wp-content/uploads/2015/05/201211151702013304.jpg)
 
+# Launch Files
+## MANUAL
+* Sonar Scan: ROS
+* Map Building: ROS
+* Path Generation: ROS
+* Arm/Disarm: RC
+* Motion: RC
+## SIM
+https://github.com/dgitz/icarus_rover_rc/blob/master/launch/Launch_SimRover.launch
+
+* Sonar Scan: Matlab
+* Map Building: ROS
+* Path Generation: ROS
+* Arm/Disarm: N/A
+* Motion: Matlab
+
+## HYBRID
+* Sonar Scan: Matlab
+* Map Building: ROS
+* Path Generation: ROS
+* Arm/Disarm: RC
+* Motion: Matlab/ROS
+
+## LIVE
+* Sonar Scan: Matlab (Training); ROS (Validation)
+* Map Building: ROS
+* Path Generation: ROS
+* Arm/Disarm: RC
+* Motion: Matlab (Training); ROS (Validation)
+  
 # ROS Nodes
 ## Robot Controller Node
  * Robot Controller stuff
@@ -93,18 +123,6 @@ The ICARUS Rover Robot Controller is made up of an ODroid-X2 running LUbuntu and
    * ICARUS_Evolution_Diagnostics (icarus_rover_rc::Diagnostic)   
 
 
-# Launch Files
-
-## SimRover
-https://github.com/dgitz/icarus_rover_rc/blob/master/launch/Launch_SimRover.launch
-### Parameters
-  1. DEBUG_MODE:
-  1. LOGGING_ENABLED:
-  1. Operation_Mode:
-  
-
-
-## LiveRover
 
 # Operation
 ## SSH Access
