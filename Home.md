@@ -1,5 +1,14 @@
 ![](https://dl.dropboxusercontent.com/u/23040168/icarus_rover/media/ShowOff/IsoView1.jpg)
 [More Pictures](https://www.dropbox.com/sh/xqt166dl8nu3lep/AAC5EqOfp8q3kuG29PimxJKya?dl=0)
+
+# Tasks To Complete
+1. Mount GoPro
+1. Dev software to display actual Rover path
+1. Dev software to have GPS Origin
+1. Check Coordinate system with real Rover
+1. Run EA Stage 1, validate on Live Rover
+1. Check Grid generation with real Sonars
+
 # Videos
 [Safety Systems and Indicators](https://www.youtube.com/watch?v=S5JWPhpmVBY&feature=youtu.be)
 # Objectives
