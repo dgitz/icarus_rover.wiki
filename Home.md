@@ -1,4 +1,5 @@
 ![](https://dl.dropboxusercontent.com/u/23040168/icarus_rover/media/ShowOff/IsoView1.jpg)
+![](https://dl.dropboxusercontent.com/u/23040168/icarus_rover/media/ShowOff/SonarRing1.jpg)
 [More Pictures](https://www.dropbox.com/sh/xqt166dl8nu3lep/AAC5EqOfp8q3kuG29PimxJKya?dl=0)
 
 # Tasks To Complete
