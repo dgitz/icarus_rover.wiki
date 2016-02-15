@@ -7,8 +7,8 @@
 1. Dev software to display actual Rover path
 1. Dev software to have GPS Origin
 1. Check Coordinate system with real Rover
-1. Run EA Stage 1, validate on Live Rover
 1. Check Grid generation with real Sonars
+1. Run EA Stage 1, validate on Live Rover
 
 # Videos
 [Safety Systems and Indicators](https://www.youtube.com/watch?v=S5JWPhpmVBY&feature=youtu.be)
