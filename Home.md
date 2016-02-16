@@ -4,11 +4,14 @@
 
 # Tasks To Complete
 1. Mount GoPro
-1. Dev software to display actual Rover path
-1. Dev software to have GPS Origin
+1. Dev software to display actual Rover path: DONE
+1. Dev software to have GPS Origin: DONE
 1. Check Coordinate system with real Rover
 1. Check Grid generation with real Sonars
 1. Run EA Stage 1, validate on Live Rover
+
+# Issues to Fix
+1. Heading fluctates wildly on rviz sometimes.
 
 # Videos
 [Safety Systems and Indicators](https://www.youtube.com/watch?v=S5JWPhpmVBY&feature=youtu.be)
