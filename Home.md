@@ -11,7 +11,7 @@
 1. Run EA Stage 1, validate on Live Rover
 
 # Issues to Fix
-1. Heading fluctates wildly on rviz sometimes.
+1. Heading fluctates wildly on rviz sometimes: FIXED.
 
 # Videos
 [Safety Systems and Indicators](https://www.youtube.com/watch?v=S5JWPhpmVBY&feature=youtu.be)
