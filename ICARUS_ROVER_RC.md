@@ -181,10 +181,14 @@ Purpose: System executes in full Autonomous mode.
 
 ## Helpful Commands
 1. Filter
+`
 rosbag filter <bagfile> Sensors_<bagfile> "topic=='Mavlink_Node/gps' or 'topic=='/Mavlink_Node/gps_state' or topoc=='/Sonic_Controller_Node/ICARUS_Sonar_Scan'"
+`
 
 1. Rostopic to csv
+`
 rostopic echo -b <bagfile> -p /topic
+`
 
 #Program
 ## Message Building Example
